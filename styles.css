@@ -684,3 +684,50 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-orange); 
         object-position: center top;
     }
 }
+
+/* Кнопка + соцсети — только для этой страницы, уникальные классы */
+.exterior-offer-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.exterior-offer-actions .submit-btn {
+    flex: 1 1 auto;
+    width: auto;
+    margin-top: 0;
+    padding-inline: 10px;
+}
+
+.exterior-offer-socials {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.exterior-offer-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.exterior-offer-social:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.exterior-offer-social.tg { background-color: #0088cc; }
+.exterior-offer-social.inst { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+
+@media (max-width: 359px) {
+    .exterior-offer-actions { flex-wrap: wrap; }
+    .exterior-offer-actions .submit-btn { flex-basis: 100%; }
+}
