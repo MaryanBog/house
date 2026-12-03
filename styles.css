@@ -731,3 +731,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-orange); 
     .exterior-offer-actions { flex-wrap: wrap; }
     .exterior-offer-actions .submit-btn { flex-basis: 100%; }
 }
+
+@media (min-width: 768px) {
+    .hidden.md\:inline-block { display: inline-block !important; }
+    .inline-block.md\:hidden { display: none !important; }
+}
+@media (max-width: 767px) {
+    .hidden.md\:inline-block { display: none !important; }
+    .inline-block.md\:hidden { display: inline-block !important; }
+}

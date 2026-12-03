@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru" class="exterior-page">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Конструктор заборов: подбор штакетника, жалюзи и ранчо | ХАУЗ.бел</title>
+    <meta name="description"
+        content="Сравните виды заборов (жалюзи, металлоштакетник, ранчо Нордо) и цвета на готовом доме. Закажите расчет материалов в Молодечно.">
+
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cloudflare.com">
+    <link rel="stylesheet"
+        href="https://googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
+        onload="this.media='all'">
+    <link rel="canonical" href="https://xn--80aaj9a.xn--90ais/exterior-fence.html">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="image" href="assets/fence-types/1.webp" fetchpriority="high">
+</head>
+
+<body>
+
+    <section class="hero-section">
+        <a class="exterior-home" href="exterior-hub.html">← Назад к выбору объекта</a>
+        <h1 class="hero-title">Заборы: <span>конструктор</span></h1>
+        <p class="hero-subtitle">Сравните форму ламелей и цвет забора на готовом участке.</p>
+    </section>
+
+    <div class="main-container">
+        <div class="layout">
+            <!-- Левая часть: Большое фото -->
+            <div class="visualization">
+                <div id="photo-loading" role="status" hidden><span>Загрузка фото…</span></div>
+                <img id="house" src="assets/fence-types/1.webp" width="2048" height="1143"
+                    alt="Забор Жалюзи, цвет Графит" fetchpriority="high" decoding="async">
+            </div>
+
+            <!-- Правая часть: Панель -->
+            <form class="controls finish-panel" aria-labelledby="finish-title">
+                <h2 id="finish-title">Параметры забора</h2>
+                <button type="button" class="design-variants-btn" id="design-variants"
+                    aria-controls="house">Дизайн-варианты <span aria-hidden="true">→</span></button>
+
+                <!-- 1. Вид профиля -->
+                <fieldset class="finish-group finish-profile">
+                    <legend>Тип забора</legend>
+                    <div class="profile-options">
+                        <label class="finish-option">
+                            <input type="radio" name="profile" value="zhalyuzi" data-label="Жалюзи" checked>
+                            <span class="profile-tile">
+                                <img src="assets/fence-types/zhalyuzi.webp" alt="Жалюзи" class="profile-thumb">
+                                <span>Жалюзи</span>
+                            </span>
+                        </label>
+                        <label class="finish-option">
+                            <input type="radio" name="profile" value="shtaketnik" data-label="Штакетник">
+                            <span class="profile-tile">
+                                <img src="assets/fence-types/shtaketnik.webp" alt="Штакетник" class="profile-thumb">
+                                <span>Штакетник</span>
+                            </span>
+                        </label>
+                        <label class="finish-option">
+                            <input type="radio" name="profile" value="rancho" data-label="Ранчо">
+                            <span class="profile-tile">
+                                <img src="assets/fence-types/rancho.webp" alt="Ранчо Нордо" class="profile-thumb">
+                                <span>Ранчо</span>
+                            </span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- 2. Цвет забора (разделен на два блока для разных типов) -->
+                <fieldset class="finish-group finish-roof">
+                    <legend>Цвет забора</legend>
+                    
+                    <!-- Цвета для ЖАЛЮЗИ -->
+                    <div class="finish-options" id="colors-zhalyuzi">
+                        <label class="finish-option"><input type="radio" name="color" value="graphite" data-label="Графит" checked><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #454956"></span><span>Графит</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="brown" data-label="Шоколад"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #5c4033"></span><span>Шоколад</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="green" data-label="Зеленый"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #2e4a35"></span><span>Зеленый</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="gray" data-label="Серый"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #99938c"></span><span>Серый</span></span></label>
+                    </div>
+
+                    <!-- Цвета для ШТАКЕТНИКА и РАНЧО (по умолчанию скрыты) -->
+                    <div class="finish-options" id="colors-new" style="display: none;">
+                        <label class="finish-option"><input type="radio" name="color" value="black" data-label="Черный"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #1c1c1c"></span><span>Черный</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="golden_oak" data-label="Античный Дуб"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #a67c52"></span><span>Античный Дуб</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="dark_oak" data-label="Темный Дуб"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #4a3123"></span><span>Темный Дуб</span></span></label>
+                        <label class="finish-option"><input type="radio" name="color" value="wine_red" data-label="Красный"><span class="finish-tile"><span class="finish-swatch" style="--finish-color: #7c2128"></span><span>RAL 3005</span></span></label>
+                    </div>
+                </fieldset>
+
+                <p class="finish-note" id="preview-status" role="status" hidden></p>
+                <div class="exterior-offer-actions">
+                    <button type="submit" class="submit-btn" id="open-estimate">Получить предложение</button>
+                    <div class="exterior-offer-socials">
+                        <a href="https://t.me/housplus" target="_blank" rel="noopener noreferrer"
+                            class="exterior-offer-social tg" aria-label="Написать в Telegram">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                <path d="M21.715 3.27a1.5 1.5 0 0 0-1.585-.23L2.633 10.22a1.5 1.5 0 0 0 .195 2.82l4.545 1.16 1.638 5.32a1.5 1.5 0 0 0 2.528.677l2.668-2.668 4.64 3.48a1.5 1.5 0 0 0 2.36-.834l3.18-14.62a1.5 1.5 0 0 0-.677-1.585zM9.58 13.872l-.203 3.616-1.093-3.505 9.482-6.32-8.186 6.209z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/houseplus.by/" target="_blank" rel="noopener noreferrer"
+                            class="exterior-offer-social inst" aria-label="Перейти в Instagram">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <dialog id="estimate-dialog" aria-labelledby="estimate-title">
+        <h2 id="estimate-title">Получить предложение</h2>
+        <form id="offer-form" class="offer-form">
+            <label>Телефон <input name="phone" type="tel" autocomplete="tel" inputmode="tel"
+                    placeholder="+375 (29) 123-45-67" pattern="\+375 \([0-9]{2}\) [0-9]{3}-[0-9]{2}-[0-9]{2}"
+                    required></label>
+            <label>Электронная почта <input name="email" type="email" autocomplete="email"
+                    placeholder="name@example.com" maxlength="254" required></label>
+            <button class="submit-btn" type="submit">Отправить заявку</button>
+        </form>
+        <p id="offer-status" role="status" hidden></p>
+    </dialog>
+    
+    <script type="text/javascript">
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114334468', 'ym');
+        ym(114334468, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/114334468" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ439DV2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+
+    <script>
+        const panel = document.querySelector('.finish-panel');
+        const photo = document.getElementById('house');
+        const previewStatus = document.getElementById('preview-status');
+        const estimate = document.getElementById('estimate-dialog');
+        
+        // Блоки с цветами
+        const colorsZhalyuzi = document.getElementById('colors-zhalyuzi');
+        const colorsNew = document.getElementById('colors-new');
+
+        // Исходное состояние (Жалюзи, Графит)
+        const original = { src: photo.getAttribute('src'), alt: 'Забор Жалюзи, цвет Графит' };
+
+        const photos = {
+            // --- ЖАЛЮЗИ (1-4) ---
+            'zhalyuzi/graphite': { src: 'assets/fence-types/1.webp', alt: 'Забор Жалюзи, цвет Графит' },
+            'zhalyuzi/brown': { src: 'assets/fence-types/2.webp', alt: 'Забор Жалюзи, цвет Шоколад' },
+            'zhalyuzi/green': { src: 'assets/fence-types/3.webp', alt: 'Забор Жалюзи, цвет Зеленый' },
+            'zhalyuzi/gray': { src: 'assets/fence-types/4.webp', alt: 'Забор Жалюзи, цвет Серый' },
+            
+            // --- ШТАКЕТНИК (5-8) ---
+            'shtaketnik/black': { src: 'assets/fence-types/5.webp', alt: 'Забор Штакетник, цвет Черный' },
+            'shtaketnik/golden_oak': { src: 'assets/fence-types/6.webp', alt: 'Забор Штакетник, цвет Античный Дуб' },
+            'shtaketnik/dark_oak': { src: 'assets/fence-types/7.webp', alt: 'Забор Штакетник, цвет Темный Дуб' },
+            'shtaketnik/wine_red': { src: 'assets/fence-types/8.webp', alt: 'Забор Штакетник, цвет Винно-красный' },
+            
+            // --- РАНЧО (9-12) ---
+            'rancho/black': { src: 'assets/fence-types/9.webp', alt: 'Забор Ранчо, цвет Черный' },
+            'rancho/golden_oak': { src: 'assets/fence-types/10.webp', alt: 'Забор Ранчо, цвет Античный Дуб' },
+            'rancho/dark_oak': { src: 'assets/fence-types/11.webp', alt: 'Забор Ранчо, цвет Темный Дуб' },
+            'rancho/wine_red': { src: 'assets/fence-types/12.webp', alt: 'Забор Ранчо, цвет Винно-красный' },
+        };
+
+        function selectedColors() {
+            const profile = panel.querySelector('input[name="profile"]:checked').value;
+            const activeColor = panel.querySelector('input[name="color"]:checked');
+            return [profile, activeColor ? activeColor.value : ''];
+        }
+
+        const designButton = document.getElementById('design-variants');
+        const loadingStatus = document.getElementById('photo-loading');
+        const openEstimate = document.getElementById('open-estimate');
+        let lastDesignNumber = 0;
+        let designActive = false;
+        let previewRequest = 0;
+        let previewLoading = false;
+        let displayedSelection = { image: original.src, variant: 'zhalyuzi/graphite' };
+
+        function setPreviewLoading(loading) {
+            previewLoading = loading;
+            loadingStatus.hidden = !loading;
+            openEstimate.disabled = loading;
+        }
+
+        async function loadPhoto(src) {
+            const image = new Image();
+            image.src = src;
+            try {
+                await image.decode();
+                return true;
+            } catch {
+                return false;
+            }
+        }
+
+        function showPhoto(src, alt, variant) {
+            photo.setAttribute('src', src);
+            photo.alt = alt;
+            displayedSelection = { image: src, variant };
+        }
+
+        async function updatePreview() {
+            designActive = false;
+            const request = ++previewRequest;
+            const key = selectedColors().join('/');
+            const match = photos[key];
+            const preview = match || original;
+            setPreviewLoading(true);
+            const loaded = await loadPhoto(preview.src);
+            if (request !== previewRequest) return;
+            setPreviewLoading(false);
+
+            if (loaded) showPhoto(preview.src, preview.alt, key);
+            previewStatus.hidden = loaded && Boolean(match);
+            previewStatus.textContent = loaded ? 'Фото для этого сочетания пока нет. Показан исходный вариант.' : 'Не удалось загрузить фото.';
+        }
+
+        // Логика переключения блоков с цветами
+        panel.addEventListener('change', (e) => {
+            if (e.target.name === 'profile') {
+                const isZhalyuzi = e.target.value === 'zhalyuzi';
+                
+                if (isZhalyuzi) {
+                    colorsZhalyuzi.style.display = 'grid';
+                    colorsNew.style.display = 'none';
+                    colorsZhalyuzi.querySelector('input').checked = true; // Сброс на Графит
+                } else {
+                    colorsZhalyuzi.style.display = 'none';
+                    colorsNew.style.display = 'grid';
+                    // Если выбранный цвет был из старого блока, сбрасываем на первый в новом
+                    if (!colorsNew.querySelector('input:checked')) {
+                        colorsNew.querySelector('input').checked = true; // Сброс на Черный
+                    }
+                }
+            }
+            updatePreview();
+        });
+
+        designButton.addEventListener('click', async () => {
+            if (previewLoading && designActive) return;
+            const request = ++previewRequest;
+            let number = designActive ? lastDesignNumber + 1 : 1;
+            designActive = true;
+            setPreviewLoading(true);
+            let loaded = false;
+            let src = '';
+            let attempts = 0;
+            const maxNumber = 100;
+
+            while (attempts < maxNumber) {
+                if (number > maxNumber) number = 1;
+                src = 'assets/fence-types/design/' + number + '.webp';
+                loaded = await loadPhoto(src);
+                if (loaded && request === previewRequest) break;
+                number++;
+                attempts++;
+            }
+
+            if (request !== previewRequest) return;
+            setPreviewLoading(false);
+            if (!loaded) {
+                designActive = false;
+                previewStatus.hidden = false;
+                previewStatus.textContent = 'Нет доступных дизайн-вариантов.';
+                return;
+            }
+            lastDesignNumber = number;
+            showPhoto(src, 'Дизайн-вариант ' + number, 'design/' + number);
+            previewStatus.hidden = true;
+        });
+
+        const offerForm = document.getElementById('offer-form');
+        const offerSubmit = offerForm.querySelector('button[type="submit"]');
+        const offerStatus = document.getElementById('offer-status');
+        const phone = offerForm.elements.phone;
+        let offerSelection;
+        let offerSending = false;
+
+        phone.addEventListener('input', () => {
+            let digits = phone.value.replace(/\D/g, '');
+            if (digits.startsWith('375')) digits = digits.slice(3);
+            else if (digits.length >= 11 && digits.startsWith('80')) digits = digits.slice(2);
+            digits = digits.slice(0, 9);
+            if (!digits) { phone.value = ''; return; }
+            let formatted = '+375 (' + digits.slice(0, 2);
+            if (digits.length > 2) formatted += ') ' + digits.slice(2, 5);
+            if (digits.length > 5) formatted += '-' + digits.slice(5, 7);
+            if (digits.length > 7) formatted += '-' + digits.slice(7, 9);
+            phone.value = formatted;
+        });
+
+        function outsideOffer(event) {
+            if (event.target !== estimate) return false;
+            const bounds = estimate.getBoundingClientRect();
+            return event.clientX < bounds.left || event.clientX >= bounds.right || event.clientY < bounds.top || event.clientY >= bounds.bottom;
+        }
+
+        let pressedOutside = false;
+        estimate.addEventListener('pointerdown', event => { pressedOutside = outsideOffer(event); });
+        estimate.addEventListener('click', event => {
+            if (pressedOutside && outsideOffer(event)) estimate.close();
+            pressedOutside = false;
+        });
+
+        panel.addEventListener('submit', event => {
+            event.preventDefault();
+            if (previewLoading) return;
+            offerSelection = displayedSelection;
+            if (!offerSending) { offerStatus.hidden = true; offerSubmit.disabled = false; }
+            estimate.showModal();
+        });
+
+        offerForm.addEventListener('submit', async event => {
+            event.preventDefault();
+            if (offerSending) return;
+            const details = Object.fromEntries(new FormData(offerForm));
+            offerSending = true;
+            offerSubmit.disabled = true;
+            offerStatus.hidden = false;
+            offerStatus.textContent = 'Отправляем письмо…';
+            try {
+                const response = await fetch('https://house-2oga.onrender.com/api/exterior-offer', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ ...offerSelection, ...details })
+                });
+                const result = await response.json();
+                if (!response.ok || result.ok !== true) throw new Error(result.error);
+                offerForm.reset();
+                offerStatus.textContent = 'Письмо с выбранным фото отправлено.';
+            } catch (error) {
+                offerStatus.textContent = error.message === 'rate_limit' ? 'Слишком много заявок.' : 'Не удалось отправить заявку.';
+            } finally {
+                offerSubmit.disabled = false;
+                offerSending = false;
+            }
+        });
+
+        updatePreview();
+    </script>
+</body>
+
+</html>
