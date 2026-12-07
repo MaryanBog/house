@@ -740,3 +740,78 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brand-orange); 
     .hidden.md\:inline-block { display: none !important; }
     .inline-block.md\:hidden { display: inline-block !important; }
 }
+
+/* ========================================= */
+/* === СТИЛИ ДЛЯ МОДАЛЬНОГО ОКНА ФОРМЫ ===== */
+/* ========================================= */
+
+.exterior-page #estimate-dialog {
+    width: min(390px, calc(100vw - 32px));
+    padding: 24px;
+    margin: auto;
+    border: 0;
+    border-radius: 16px;
+    color: #2D2D2D;
+    background: #fff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.exterior-page #estimate-dialog::backdrop {
+    background: rgb(0 0 0 / 55%);
+}
+
+.exterior-page #estimate-dialog > * + * {
+    margin-top: 12px;
+}
+
+.exterior-page #estimate-dialog,
+.exterior-page #estimate-dialog * {
+    font-family: Roboto, Arial, sans-serif;
+}
+
+#estimate-title {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.offer-form {
+    display: grid;
+    gap: 14px;
+}
+
+.offer-form label {
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.offer-form input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #c6c2bd;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 400;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.offer-form input:focus {
+    outline: 2px solid #c75623;
+    outline-offset: 1px;
+}
+
+.offer-form .submit-btn {
+    margin: 2px 0 0;
+    font-size: 16px;
+}
+
+#offer-status {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 12px;
+}
