@@ -5,17 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Конструктор интерьера: подбор обоев и ламината | ХАУЗ.бел</title>
-    <meta name="description"
-        content="Интерактивный подбор обоев и ламината по стилю и помещению. Выберите гостиную, спальню или кухню и найдите идеальное сочетание материалов.">
+    <meta name="description" content="Интерактивный подбор обоев и ламината по стилю и помещению. Выберите гостиную, спальню или кухню и найдите идеальное сочетание материалов.">
 
     <link rel="icon" type="image/svg+xml" href="logo.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <link rel="canonical" href="https://xn--80aaj9a.xn--90ais/constructor.html">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,31 +35,22 @@
             <div class="wizard-header bg-charcoal text-white p-6 sm:p-8 border-b border-gray-800">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
                     <div>
-                        <span
-                            class="text-xs font-montserrat font-bold text-house-orange uppercase tracking-widest block mb-1">Интерактивный
-                            подбор</span>
-                        <h2 class="text-xl sm:text-2xl font-bold font-montserrat" id="stepMainTitle">Шаг 1. Для какого
-                            помещения подбираем?</h2>
+                        <span class="text-xs font-montserrat font-bold text-house-orange uppercase tracking-widest block mb-1">Интерактивный подбор</span>
+                        <h2 class="text-xl sm:text-2xl font-bold font-montserrat" id="stepMainTitle">Шаг 1. Для какого помещения подбираем?</h2>
                     </div>
                     <div class="flex items-center gap-3">
-                        <div
-                            class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
-                            <span id="stepNum1"
-                                class="w-7 h-7 rounded-xl bg-house-orange text-white font-montserrat font-bold text-xs flex items-center justify-center">1</span>
+                        <div class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
+                            <span id="stepNum1" class="w-7 h-7 rounded-xl bg-house-orange text-white font-montserrat font-bold text-xs flex items-center justify-center">1</span>
                             <span class="text-xs font-montserrat font-bold hidden sm:inline">Помещение</span>
                         </div>
                         <i class="fa-solid fa-chevron-right text-gray-600 text-xs"></i>
-                        <div
-                            class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
-                            <span id="stepNum2"
-                                class="w-7 h-7 rounded-xl bg-gray-700 text-gray-300 font-montserrat font-bold text-xs flex items-center justify-center">2</span>
+                        <div class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
+                            <span id="stepNum2" class="w-7 h-7 rounded-xl bg-gray-700 text-gray-300 font-montserrat font-bold text-xs flex items-center justify-center">2</span>
                             <span class="text-xs font-montserrat font-bold hidden sm:inline">Стиль</span>
                         </div>
                         <i class="fa-solid fa-chevron-right text-gray-600 text-xs"></i>
-                        <div
-                            class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
-                            <span id="stepNum3"
-                                class="w-7 h-7 rounded-xl bg-gray-700 text-gray-300 font-montserrat font-bold text-xs flex items-center justify-center">3</span>
+                        <div class="flex items-center gap-2 bg-charcoal-dark px-4 py-2 rounded-2xl border border-gray-700">
+                            <span id="stepNum3" class="w-7 h-7 rounded-xl bg-gray-700 text-gray-300 font-montserrat font-bold text-xs flex items-center justify-center">3</span>
                             <span class="text-xs font-montserrat font-bold hidden sm:inline">Результат</span>
                         </div>
                     </div>
@@ -75,16 +63,10 @@
                 <div id="step1" class="tab-content space-y-8">
                     <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="room" value="living" class="sr-only" checked
-                                onchange="selectRoom('living', 'Гостиная')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div
-                                    class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all">
-                                    <i class="fa-solid fa-couch"></i></div>
+                            <input type="radio" name="room" value="living" class="sr-only" checked onchange="selectRoom('living', 'Гостиная')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all"><i class="fa-solid fa-check"></i></div>
+                                <div class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all"><i class="fa-solid fa-couch"></i></div>
                                 <div>
                                     <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Гостиная</h3>
                                     <p class="text-xs text-charcoal/60 font-roboto">Пространство для всей семьи</p>
@@ -92,16 +74,10 @@
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="room" value="bedroom" class="sr-only"
-                                onchange="selectRoom('bedroom', 'Спальня')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div
-                                    class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all">
-                                    <i class="fa-solid fa-bed"></i></div>
+                            <input type="radio" name="room" value="bedroom" class="sr-only" onchange="selectRoom('bedroom', 'Спальня')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all"><i class="fa-solid fa-check"></i></div>
+                                <div class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all"><i class="fa-solid fa-bed"></i></div>
                                 <div>
                                     <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Спальня</h3>
                                     <p class="text-xs text-charcoal/60 font-roboto">Уют и мягкие природные тона</p>
@@ -109,16 +85,10 @@
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="room" value="hallway" class="sr-only"
-                                onchange="selectRoom('hallway', 'Прихожая')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div
-                                    class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all">
-                                    <i class="fa-solid fa-door-open"></i></div>
+                            <input type="radio" name="room" value="hallway" class="sr-only" onchange="selectRoom('hallway', 'Прихожая')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all"><i class="fa-solid fa-check"></i></div>
+                                <div class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all"><i class="fa-solid fa-door-open"></i></div>
                                 <div>
                                     <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Прихожая</h3>
                                     <p class="text-xs text-charcoal/60 font-roboto">Стойкость к влаге и трению</p>
@@ -126,16 +96,10 @@
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="room" value="kitchen" class="sr-only"
-                                onchange="selectRoom('kitchen', 'Кухня')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div
-                                    class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all">
-                                    <i class="fa-solid fa-kitchen-set"></i></div>
+                            <input type="radio" name="room" value="kitchen" class="sr-only" onchange="selectRoom('kitchen', 'Кухня')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all text-center relative group h-full flex flex-col justify-between items-center">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all"><i class="fa-solid fa-check"></i></div>
+                                <div class="icon-box w-16 h-16 rounded-2xl bg-white shadow-sm text-charcoal text-2xl flex items-center justify-center mb-4 transition-all"><i class="fa-solid fa-kitchen-set"></i></div>
                                 <div>
                                     <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Кухня</h3>
                                     <p class="text-xs text-charcoal/60 font-roboto">Практичные моющиеся фактуры</p>
@@ -144,12 +108,8 @@
                         </label>
                     </div>
                     <div class="wizard-actions border-t border-gray-100">
-                        <a href="index.html#top"
-                            class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl"><i
-                                class="fa-solid fa-arrow-left" aria-hidden="true"></i> На главную</a>
-                        <button onclick="goToStep(2)"
-                            class="wizard-primary font-montserrat font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-glow-orange transition-all flex items-center gap-3">Выбрать
-                            стиль <i class="fa-solid fa-arrow-right"></i></button>
+                        <a href="index.html#top" class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> На главную</a>
+                        <button onclick="goToStep(2)" class="wizard-primary font-montserrat font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-glow-orange transition-all flex items-center gap-3">Выбрать стиль <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
                 </div>
 
@@ -157,230 +117,137 @@
                 <div id="step2" class="tab-content hidden">
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="style" value="minimal" class="sr-only" checked
-                                onchange="selectStyle('minimal', 'Светлый минимализм')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div class="style-preview w-full rounded-xl overflow-hidden"><img
-                                        src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=500&q=80"
-                                        alt="" width="500" height="333" loading="lazy"
-                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                </div>
-                                <div>
-                                    <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Светлый
-                                        минимализм</h3>
-                                    <p class="text-xs text-charcoal/60 font-roboto">Много света, бежево-серые оттенки
-                                    </p>
-                                </div>
+                            <input type="radio" name="style" value="minimal" class="sr-only" checked onchange="selectStyle('minimal', 'Светлый минимализм')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10"><i class="fa-solid fa-check"></i></div>
+                                <div class="style-preview w-full rounded-xl overflow-hidden"><img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=500&q=80" alt="" width="500" height="333" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+                                <div><h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Светлый минимализм</h3><p class="text-xs text-charcoal/60 font-roboto">Много света, бежево-серые оттенки</p></div>
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="style" value="cozy" class="sr-only"
-                                onchange="selectStyle('cozy', 'Теплый уют')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div class="style-preview w-full rounded-xl overflow-hidden"><img
-                                        src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=500&q=80"
-                                        alt="" width="500" height="333" loading="lazy"
-                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                </div>
-                                <div>
-                                    <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Теплый уют</h3>
-                                    <p class="text-xs text-charcoal/60 font-roboto">Натуральное дерево и текстиль</p>
-                                </div>
+                            <input type="radio" name="style" value="cozy" class="sr-only" onchange="selectStyle('cozy', 'Теплый уют')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10"><i class="fa-solid fa-check"></i></div>
+                                <div class="style-preview w-full rounded-xl overflow-hidden"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=500&q=80" alt="" width="500" height="333" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+                                <div><h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Теплый уют</h3><p class="text-xs text-charcoal/60 font-roboto">Натуральное дерево и текстиль</p></div>
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="style" value="loft" class="sr-only"
-                                onchange="selectStyle('loft', 'Современный графит')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div class="style-preview w-full rounded-xl overflow-hidden"><img
-                                        src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=80"
-                                        alt="" width="500" height="333" loading="lazy"
-                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                </div>
-                                <div>
-                                    <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Современный
-                                        графит</h3>
-                                    <p class="text-xs text-charcoal/60 font-roboto">Глубокие темные акценты</p>
-                                </div>
+                            <input type="radio" name="style" value="loft" class="sr-only" onchange="selectStyle('loft', 'Современный графит')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10"><i class="fa-solid fa-check"></i></div>
+                                <div class="style-preview w-full rounded-xl overflow-hidden"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=500&q=80" alt="" width="500" height="333" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+                                <div><h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Современный графит</h3><p class="text-xs text-charcoal/60 font-roboto">Глубокие темные акценты</p></div>
                             </div>
                         </label>
                         <label class="option-card cursor-pointer">
-                            <input type="radio" name="style" value="eco" class="sr-only"
-                                onchange="selectStyle('eco', 'Эко-стиль')">
-                            <div
-                                class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
-                                <div
-                                    class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10">
-                                    <i class="fa-solid fa-check"></i></div>
-                                <div class="style-preview w-full rounded-xl overflow-hidden"><img
-                                        src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80"
-                                        alt="" width="500" height="333" loading="lazy"
-                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                </div>
-                                <div>
-                                    <h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Эко-стиль</h3>
-                                    <p class="text-xs text-charcoal/60 font-roboto">Природные орнаменты и дуб</p>
-                                </div>
+                            <input type="radio" name="style" value="eco" class="sr-only" onchange="selectStyle('eco', 'Эко-стиль')">
+                            <div class="bg-warm-card p-6 rounded-2xl border-2 border-gray-200 hover:border-gray-400 transition-all relative group h-full flex flex-col justify-between">
+                                <div class="check-badge absolute top-3 right-3 w-6 h-6 rounded-full bg-house-orange text-white text-xs flex items-center justify-center opacity-0 scale-75 transition-all z-10"><i class="fa-solid fa-check"></i></div>
+                                <div class="style-preview w-full rounded-xl overflow-hidden"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80" alt="" width="500" height="333" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+                                <div><h3 class="font-montserrat font-bold text-base text-charcoal mb-1">Эко-стиль</h3><p class="text-xs text-charcoal/60 font-roboto">Природные орнаменты и дуб</p></div>
                             </div>
                         </label>
                     </div>
                     <div class="wizard-actions border-t border-gray-100">
-                        <button onclick="goToStep(1)"
-                            class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl"><i
-                                class="fa-solid fa-arrow-left mr-2"></i> Назад</button>
-                        <button onclick="generateMatch()"
-                            class="wizard-primary font-montserrat font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-glow-orange transition-all flex items-center gap-3">Показать
-                            результат <i class="fa-solid fa-wand-magic-sparkles"></i></button>
+                        <button onclick="goToStep(1)" class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl"><i class="fa-solid fa-arrow-left mr-2"></i> Назад</button>
+                        <button onclick="generateMatch()" class="wizard-primary font-montserrat font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-glow-orange transition-all flex items-center gap-3">Показать результат <i class="fa-solid fa-wand-magic-sparkles"></i></button>
                     </div>
                 </div>
 
                 <!-- STEP 3 -->
                 <div id="step3" data-result-style="minimal" class="tab-content hidden space-y-8">
-                    <div
-                        class="bg-warm-card p-4 rounded-2xl border border-gray-200 flex flex-wrap items-center justify-between gap-4">
+                    <div class="bg-warm-card p-4 rounded-2xl border border-gray-200 flex flex-wrap items-center justify-between gap-4">
                         <div class="flex items-center gap-4 text-xs font-montserrat font-bold text-charcoal uppercase">
-                            <span><i class="fa-solid fa-house text-house-orange mr-1.5"></i> <span
-                                    id="resRoomText">Гостиная</span></span>
+                            <span><i class="fa-solid fa-house text-house-orange mr-1.5"></i> <span id="resRoomText">Гостиная</span></span>
                             <span class="text-gray-300">•</span>
-                            <span><i class="fa-solid fa-palette text-house-orange mr-1.5"></i> <span
-                                    id="resStyleText">Светлый минимализм</span></span>
+                            <span><i class="fa-solid fa-palette text-house-orange mr-1.5"></i> <span id="resStyleText">Светлый минимализм</span></span>
                         </div>
-                        <button onclick="goToStep(1)"
-                            class="text-xs font-montserrat font-bold text-house-orange hover:underline uppercase">Изменить
-                            параметры</button>
+                        <button onclick="goToStep(1)" class="text-xs font-montserrat font-bold text-house-orange hover:underline uppercase">Изменить параметры</button>
                     </div>
 
                     <div class="grid lg:grid-cols-12 gap-8 items-stretch">
                         <!-- ОБОИ -->
-                        <div
-                            class="lg:col-span-5 bg-white rounded-3xl p-6 border-2 border-gray-200 hover:border-house-orange transition-all shadow-soft flex flex-col justify-between">
+                        <div class="lg:col-span-5 bg-white rounded-3xl p-6 border-2 border-gray-200 hover:border-house-orange transition-all shadow-soft flex flex-col justify-between">
                             <div>
                                 <div class="flex justify-between items-center mb-3">
-                                    <span
-                                        class="bg-charcoal text-white text-[10px] font-montserrat font-bold uppercase px-3 py-1 rounded-full">Стены
-                                        • Обои</span>
+                                    <span class="bg-charcoal text-white text-[10px] font-montserrat font-bold uppercase px-3 py-1 rounded-full">Стены • Обои</span>
                                 </div>
                                 <!-- КЛИКАБЕЛЬНАЯ КАРТИНКА ОБОЕВ -->
-                                <figure class="result-sample result-sample-wall cursor-pointer group relative"
-                                    onclick="openGallery('wall')">
-                                    <img id="wpImage" src="assets/wallpapers/image5.webp" alt="Обои"
-                                        style="width: 100%; height: 220px; object-fit: cover; border-radius: 12px;">
-                                    <div
-                                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center rounded-xl">
-                                        <span class="text-white font-bold text-sm bg-black/50 px-3 py-1 rounded-full"><i
-                                                class="fa-solid fa-pen-to-square mr-2"></i>Изменить</span>
+                                <figure class="result-sample result-sample-wall cursor-pointer group relative" onclick="event.preventDefault(); openGallery('wall');">
+                                    <img id="wpImage" src="assets/wallpapers/image5.webp" alt="Обои" style="width: 100%; height: 220px; object-fit: cover; border-radius: 12px;">
+                                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center rounded-xl">
+                                        <span class="text-white font-bold text-sm bg-black/50 px-3 py-1 rounded-full"><i class="fa-solid fa-pen-to-square mr-2"></i>Изменить</span>
                                     </div>
                                     <figcaption>Пример фактуры</figcaption>
                                 </figure>
-                                <h3 class="font-montserrat font-bold text-xl text-charcoal mb-2 mt-4" id="wpName">Обои
-                                    Marburg Nuvia 36747</h3>
-
+                                <h3 class="font-montserrat font-bold text-xl text-charcoal mb-2 mt-4" id="wpName">Обои Marburg Nuvia 36747</h3>
+                                
                                 <div class="flex flex-wrap gap-2 mt-3" id="wpFeatures"></div>
                             </div>
                         </div>
-
+                        
                         <div class="lg:col-span-2 flex flex-col items-center justify-center py-4">
-                            <div
-                                class="w-14 h-14 rounded-full bg-house-orange text-white text-2xl font-black flex items-center justify-center shadow-glow-orange">
-                                +</div>
-                            <span
-                                class="font-montserrat font-bold text-xs uppercase tracking-wider text-charcoal mt-3 text-center">Сочетание
-                                материалов</span>
+                            <div class="w-14 h-14 rounded-full bg-house-orange text-white text-2xl font-black flex items-center justify-center shadow-glow-orange">+</div>
+                            <span class="font-montserrat font-bold text-xs uppercase tracking-wider text-charcoal mt-3 text-center">Сочетание материалов</span>
                         </div>
 
                         <!-- ЛАМИНАТ -->
-                        <div
-                            class="lg:col-span-5 bg-white rounded-3xl p-6 border-2 border-gray-200 hover:border-house-orange transition-all shadow-soft flex flex-col justify-between">
+                        <div class="lg:col-span-5 bg-white rounded-3xl p-6 border-2 border-gray-200 hover:border-house-orange transition-all shadow-soft flex flex-col justify-between">
                             <div>
                                 <div class="flex justify-between items-center mb-3">
-                                    <span
-                                        class="bg-charcoal text-white text-[10px] font-montserrat font-bold uppercase px-3 py-1 rounded-full">Пол
-                                        • Ламинат</span>
+                                    <span class="bg-charcoal text-white text-[10px] font-montserrat font-bold uppercase px-3 py-1 rounded-full">Пол • Ламинат</span>
                                 </div>
                                 <!-- КЛИКАБЕЛЬНАЯ КАРТИНКА ЛАМИНАТА -->
-                                <figure class="result-sample result-sample-floor cursor-pointer group relative"
-                                    onclick="openGallery('floor')">
-                                    <img id="lamImage" src="assets/laminate/image17.webp" alt="Ламинат"
-                                        style="width: 100%; height: 220px; object-fit: cover; border-radius: 12px;">
-                                    <div
-                                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center rounded-xl">
-                                        <span class="text-white font-bold text-sm bg-black/50 px-3 py-1 rounded-full"><i
-                                                class="fa-solid fa-pen-to-square mr-2"></i>Изменить</span>
+                                <figure class="result-sample result-sample-floor cursor-pointer group relative" onclick="event.preventDefault(); openGallery('floor');">
+                                    <img id="lamImage" src="assets/laminate/image17.webp" alt="Ламинат" style="width: 100%; height: 220px; object-fit: cover; border-radius: 12px;">
+                                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center rounded-xl">
+                                        <span class="text-white font-bold text-sm bg-black/50 px-3 py-1 rounded-full"><i class="fa-solid fa-pen-to-square mr-2"></i>Изменить</span>
                                     </div>
                                     <figcaption>Пример фактуры</figcaption>
                                 </figure>
-                                <h3 class="font-montserrat font-bold text-xl text-charcoal mb-2 mt-4" id="lamName">Joss
-                                    Beaumont OPUS «Бовуар»</h3>
-
+                                <h3 class="font-montserrat font-bold text-xl text-charcoal mb-2 mt-4" id="lamName">Joss Beaumont OPUS «Бовуар»</h3>
+                                
                                 <div class="flex flex-wrap gap-2 mt-3" id="lamFeatures"></div>
                             </div>
                         </div>
                     </div>
 
-                    <div
-                        class="bg-charcoal text-white p-6 sm:p-8 rounded-3xl relative overflow-hidden border border-gray-800">
+                    <div class="bg-charcoal text-white p-6 sm:p-8 rounded-3xl relative overflow-hidden border border-gray-800">
                         <div class="flex items-start gap-4 relative z-10">
-                            <div
-                                class="w-12 h-12 rounded-2xl bg-house-orange text-white text-xl flex items-center justify-center shrink-0 shadow-glow-orange">
-                                <i class="fa-solid fa-lightbulb"></i></div>
+                            <div class="w-12 h-12 rounded-2xl bg-house-orange text-white text-xl flex items-center justify-center shrink-0 shadow-glow-orange"><i class="fa-solid fa-lightbulb"></i></div>
                             <div>
-                                <h4 class="font-montserrat font-bold text-base mb-1 text-white">Почему материалы
-                                    сочетаются?</h4>
-                                <p class="text-xs sm:text-sm text-gray-300 font-roboto leading-relaxed"
-                                    id="designerNote"></p>
+                                <h4 class="font-montserrat font-bold text-base mb-1 text-white">Почему материалы сочетаются?</h4>
+                                <p class="text-xs sm:text-sm text-gray-300 font-roboto leading-relaxed" id="designerNote"></p>
                             </div>
                         </div>
                     </div>
 
                     <div class="result-actions flex flex-wrap gap-4 items-center justify-between">
-                        <a href="index.html#top"
-                            class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl px-6 py-3 hover:bg-charcoal hover:text-white transition-all inline-flex items-center"
-                            style="text-decoration: none;">
+                        <a href="index.html#top" class="wizard-back border border-charcoal text-charcoal font-montserrat font-bold text-xs uppercase rounded-xl px-6 py-3 hover:bg-charcoal hover:text-white transition-all inline-flex items-center" style="text-decoration: none;">
                             <i class="fa-solid fa-arrow-left mr-2"></i> На главную
                         </a>
 
                         <div class="flex items-center gap-4 flex-wrap">
-                            <a href="https://t.me/housplus" id="smart-link-btn" target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-link py-3 px-6 font-montserrat font-bold text-xs uppercase rounded-xl"
-                                style="text-decoration: none;">
+                            <a href="https://t.me/housplus" id="smart-link-btn" target="_blank" rel="noopener noreferrer" class="contact-link py-3 px-6 font-montserrat font-bold text-xs uppercase rounded-xl" style="text-decoration: none;">
                                 Уточнить наличие образцов
                             </a>
 
                             <div class="flex gap-2">
-                                <a href="https://t.me/housplus" target="_blank" rel="noopener noreferrer"
-                                    class="exterior-offer-social tg" aria-label="Написать в Telegram">
-                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"
-                                        aria-hidden="true">
-                                        <path
-                                            d="M21.715 3.27a1.5 1.5 0 0 0-1.585-.23L2.633 10.22a1.5 1.5 0 0 0 .195 2.82l4.545 1.16 1.638 5.32a1.5 1.5 0 0 0 2.528.677l2.668-2.668 4.64 3.48a1.5 1.5 0 0 0 2.36-.834l3.18-14.62a1.5 1.5 0 0 0-.677-1.585zM9.58 13.872l-.203 3.616-1.093-3.505 9.482-6.32-8.186 6.209z" />
+                                <a href="https://t.me/housplus" target="_blank" rel="noopener noreferrer" class="exterior-offer-social tg" aria-label="Написать в Telegram">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                        <path d="M21.715 3.27a1.5 1.5 0 0 0-1.585-.23L2.633 10.22a1.5 1.5 0 0 0 .195 2.82l4.545 1.16 1.638 5.32a1.5 1.5 0 0 0 2.528.677l2.668-2.668 4.64 3.48a1.5 1.5 0 0 0 2.36-.834l3.18-14.62a1.5 1.5 0 0 0-.677-1.585zM9.58 13.872l-.203 3.616-1.093-3.505 9.482-6.32-8.186 6.209z" />
                                     </svg>
                                 </a>
-                                <a href="https://www.instagram.com/oboi.molo" target="_blank" rel="noopener noreferrer"
-                                    class="exterior-offer-social inst" aria-label="Перейти в Instagram">
-                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"
-                                        aria-hidden="true">
-                                        <path
-                                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                                <a href="https://www.instagram.com/oboi.molo" target="_blank" rel="noopener noreferrer" class="exterior-offer-social inst" aria-label="Перейти в Instagram">
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
                                     </svg>
                                 </a>
                             </div>
                         </div>
 
-                        <button onclick="generateMatch()"
-                            class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-montserrat font-bold text-xs uppercase px-6 py-3 rounded-xl transition-all">
+                        <button onclick="generateMatch()" class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-montserrat font-bold text-xs uppercase px-6 py-3 rounded-xl transition-all">
                             <i class="fa-solid fa-rotate-right mr-2"></i> Другое сочетание
                         </button>
                     </div>
@@ -390,21 +257,19 @@
         </div>
     </main>
 
-    <!-- МОДАЛЬНОЕ ОКНО (СКРЫТО ПО УМОЛЧАНИЮ) -->
-    <div id="gallery-dialog" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; display: none; z-index: 1000; align-items: center; justify-content: center;">
-        
-        <!-- Убрали max-w-4xl, чтобы окно могло менять ширину -->
-        <div id="gallery-content" class="bg-white rounded-3xl flex flex-col overflow-hidden shadow-2xl relative" style="background: white; border-radius: 24px; display: flex; flex-direction: column; transition: width 0.3s ease;">
+    <!-- МОДАЛЬНОЕ ОКНО -->
+    <div id="gallery-dialog" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 9999; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; padding: 20px;">
+        <div id="gallery-content" style="background: white; border-radius: 24px; display: flex; flex-direction: column; overflow: hidden; max-height: 90vh; transition: width 0.3s ease; box-shadow: 0 20px 40px rgba(0,0,0,0.2);">
             
             <!-- Шапка -->
-            <div class="p-4 flex justify-end bg-warm-card" style="padding: 16px; display: flex; justify-content: flex-end; background: #FAFAFA; border-bottom: 1px solid #eee; flex-shrink: 0;">
-                <button onclick="document.getElementById('gallery-dialog').style.display='none'" class="w-10 h-10 rounded-full bg-white border border-gray-200 text-charcoal hover:bg-gray-100 transition-colors flex items-center justify-center" style="width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ddd; background: white; cursor: pointer; display: flex; align-items: center; justify-content: center;">
-                    <i class="fa-solid fa-xmark text-lg" style="font-size: 18px; color: #2D2D2D;"></i>
+            <div style="padding: 16px; display: flex; justify-content: flex-end; background: #FAFAFA; border-bottom: 1px solid #eee;">
+                <button onclick="document.getElementById('gallery-dialog').style.display='none'" style="width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ddd; background: white; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+                    <i class="fa-solid fa-xmark" style="font-size: 18px; color: #2D2D2D;"></i>
                 </button>
             </div>
             
-            <!-- Сетка с картинками -->
-            <div class="p-6 bg-white" style="padding: 24px;">
+            <!-- Сетка -->
+            <div style="padding: 24px; overflow-y: auto;">
                 <div id="gallery-grid" style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center;">
                     <!-- Сюда скрипт будет вставлять карточки -->
                 </div>
@@ -424,9 +289,7 @@
         })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114334468', 'ym');
         ym(114334468, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
     </script>
-    <noscript>
-        <div><img src="https://mc.yandex.ru/watch/114334468" style="position:absolute; left:-9999px;" alt="" /></div>
-    </noscript>
+    <noscript><div><img src="https://mc.yandex.ru/watch/114334468" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ439DV2"></script>
     <script>
@@ -464,16 +327,16 @@
 
             const wall = getRandomItem(database[style].walls);
             const floor = getRandomItem(database[style].floors);
-
+            
             const advice = expertAdvice[`${room}_${style}`];
 
             // Подставляем обои
             document.getElementById('wpName').innerText = wall.name;
             document.getElementById('wpImage').src = wall.img;
-
+            
             // Генерируем бейджи для обоев
             const wpFeaturesContainer = document.getElementById('wpFeatures');
-            wpFeaturesContainer.innerHTML = '';
+            wpFeaturesContainer.innerHTML = ''; 
             if (wall.features) {
                 wall.features.forEach(feature => {
                     let icon = 'fa-tag';
@@ -493,10 +356,10 @@
             // Подставляем ламинат
             document.getElementById('lamName').innerText = floor.name;
             document.getElementById('lamImage').src = floor.img;
-
+            
             // Генерируем бейджи для ламината
             const featuresContainer = document.getElementById('lamFeatures');
-            featuresContainer.innerHTML = '';
+            featuresContainer.innerHTML = ''; 
             if (floor.features) {
                 floor.features.forEach(feature => {
                     let icon = 'fa-tag';
@@ -514,7 +377,7 @@
             }
 
             document.getElementById('designerNote').innerText = advice;
-
+            
             document.getElementById('resRoomText').innerText = selectedState.roomName;
             document.getElementById('resStyleText').innerText = selectedState.styleName;
 
@@ -525,9 +388,9 @@
         function updateSmartLink() {
             const btn = document.getElementById('smart-link-btn');
             if (!btn) return;
-
+            
             const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 768;
-
+            
             if (isMobile) {
                 btn.href = 'tel:+375293979772';
                 btn.removeAttribute('target');
@@ -543,7 +406,7 @@
         // Функция открытия галереи
         function openGallery(type) {
             const dialog = document.getElementById('gallery-dialog');
-            const content = document.getElementById('gallery-content'); // Получаем блок окна
+            const content = document.getElementById('gallery-content');
             const grid = document.getElementById('gallery-grid');
             
             grid.innerHTML = '';
@@ -551,18 +414,14 @@
             const style = selectedState.styleKey;
             const items = type === 'wall' ? database[style].walls : database[style].floors;
             
-            // --- РАСЧЕТ ШИРИНЫ ОКНА ---
-            // 220px (карточка) + 24px (отступ) = 244px на карточку. Добавляем 48px на отступы по краям.
+            // Расчет ширины окна
             const cardWidth = 220;
             const gap = 24;
             const padding = 48;
-            
-            // Если карточек больше 3, ограничиваем ширину окна, чтобы оно не вылезло за экран
             const count = Math.min(items.length, 3); 
             const calculatedWidth = (count * cardWidth) + ((count - 1) * gap) + padding;
             
             content.style.width = calculatedWidth + 'px';
-            // ---------------------------
 
             items.forEach((item) => {
                 const card = document.createElement('div');
