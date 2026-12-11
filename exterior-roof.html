@@ -11,14 +11,14 @@
         content="Сравните виды металлочерепицы (Морено, Германо, Нордо, СуперМонтеррей) и цвета кровли на готовом доме. Закажите расчет материалов в Молодечно.">
 
     <link rel="icon" type="image/svg+xml" href="/logo.svg">
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="stylesheet"
-        href="https://googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="https://cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
         onload="this.media='all'">
-    <link rel="canonical" href="https://xn--80aaj9a.xn--90ais">
+    <link rel="canonical" href="https://xn--80ao9ag.xn--90ais/exterior-roof.html">
     <link rel="stylesheet" href="styles.css">
 
     <!-- Предзагрузка стартового фото -->
@@ -29,7 +29,7 @@
 <body>
 
     <section class="hero-section">
-        <a class="exterior-home" href="exterior-hub.html">← Назад к выбору объекта</a>
+        <a class="exterior-home" href="/">← На главную</a>
         <h1 class="hero-title">Металлочерепица: <span>конструктор</span></h1>
         <p class="hero-subtitle">Сравните форму профиля и цвет кровли на готовом доме.</p>
     </section>
@@ -317,7 +317,7 @@
             offerStatus.hidden = false;
             offerStatus.textContent = 'Отправляем письмо…';
             try {
-                const response = await fetch('https://onrender.com', {
+                const response = await fetch('https://house-2oga.onrender.com/api/exterior-offer', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ ...offerSelection, ...details })

@@ -10,14 +10,14 @@
         content="Сравните виды заборов (жалюзи, металлоштакетник, ранчо Нордо) и цвета на готовом доме. Закажите расчет материалов в Молодечно.">
 
     <link rel="icon" type="image/svg+xml" href="/logo.svg">
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="stylesheet"
-        href="https://googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="https://cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print"
         onload="this.media='all'">
-    <link rel="canonical" href="https://xn--80aaj9a.xn--90ais/exterior-fence.html">
+    <link rel="canonical" href="https://xn--80ao9ag.xn--90ais/exterior-fence.html">
     <link rel="stylesheet" href="styles.css">
     <link rel="preload" as="image" href="assets/fence-types/1.webp" fetchpriority="high">
 </head>
@@ -25,7 +25,7 @@
 <body>
 
     <section class="hero-section">
-        <a class="exterior-home" href="exterior-hub.html">← Назад к выбору объекта</a>
+        <a class="exterior-home" href="/">← На главную</a>
         <h1 class="hero-title">Заборы: <span>конструктор</span></h1>
         <p class="hero-subtitle">Сравните форму ламелей и цвет забора на готовом участке.</p>
     </section>
@@ -236,7 +236,6 @@
             previewStatus.textContent = loaded ? 'Фото для этого сочетания пока нет. Показан исходный вариант.' : 'Не удалось загрузить фото.';
         }
 
-        // Логика переключения блоков с цветами
         panel.addEventListener('change', (e) => {
             if (e.target.name === 'profile') {
                 const isZhalyuzi = e.target.value === 'zhalyuzi';
@@ -244,14 +243,11 @@
                 if (isZhalyuzi) {
                     colorsZhalyuzi.style.display = 'grid';
                     colorsNew.style.display = 'none';
-                    colorsZhalyuzi.querySelector('input').checked = true; // Сброс на Графит
+                    colorsZhalyuzi.querySelector('input').checked = true; 
                 } else {
                     colorsZhalyuzi.style.display = 'none';
                     colorsNew.style.display = 'grid';
-                    // Если выбранный цвет был из старого блока, сбрасываем на первый в новом
-                    if (!colorsNew.querySelector('input:checked')) {
-                        colorsNew.querySelector('input').checked = true; // Сброс на Черный
-                    }
+                    colorsNew.querySelector('input').checked = true; // Всегда сбрасываем на Черный
                 }
             }
             updatePreview();

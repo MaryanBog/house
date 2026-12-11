@@ -84,8 +84,8 @@ def send_offer(email, phone, selection, image):
     }).encode()
     
     req = urllib.request.Request(
-        "https://resend.com",
-        data=payload,
+    "https://api.resend.com/emails",
+    data=payload,
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
