@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="4137 10860 12000 2882">
+ <defs>
+  <style>
+   .fil2{fill:#FEFEFE}.fil0{fill:#EF7F1A}.fil1{fill:#B55E1E}
+   .fil3{fill:#9CA3AF}.fil5{fill:#3D3D3D}
+  </style>
+ </defs>
+
+ <rect class="fil5" x="4137" y="10860" width="12000" height="2882"/>
+
+ <polygon class="fil0" points="5580.77,10860.79 6510.19,10860.79 5067.01,13741.21 4137.59,13741.21"/>
+ <polygon class="fil0" points="6611.13,10860.79 7540.55,10860.79 6097.37,13741.21 5167.95,13741.21"/>
+ <polygon class="fil1" points="7286.44,12208.62 8215.86,12208.62 7540.55,10860.79 7075.85,11788.29"/>
+ <polygon class="fil2" points="5009.93,10860.79 4423.33,10860.79 4423.33,12935.24 5009.93,11764.46"/>
+
+ <text x="8400" y="12450" font-size="1250" letter-spacing="-30"
+       font-family="Montserrat, Arial Black, sans-serif" font-weight="900"><tspan class="fil2">ХАУЗ</tspan><tspan class="fil0">.бел</tspan></text>
+
+ <text class="fil3" x="8420" y="13350" font-size="320" letter-spacing="73"
+       font-family="Montserrat, Arial, sans-serif" font-weight="700">ХАУЗ ПЛЮС • МОЛОДЕЧНО</text>
+</svg>
