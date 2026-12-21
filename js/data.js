@@ -42,6 +42,12 @@ const database = {
             { name: 'Обои Sylva 36899-001 (Синие)', img: 'assets/wallpapers/image18.webp' },
             { name: 'Обои Sylva 36806', img: 'assets/wallpapers/image13.webp' },
             { name: 'Обои Sylva 59605 (Елочка)', img: 'assets/wallpapers/image16.webp' }
+            { name: 'Обои Палитра «Салгаду» PP72710-24', img: 'assets/wallpapers/pp_72710-24.webp' },
+            { name: 'Обои Палитра «Салгаду» PP72710-77', img: 'assets/wallpapers/pp_72710-77.webp' },
+            { name: 'Обои Палитра «Салгаду» PP72710-82', img: 'assets/wallpapers/pp_72710-82.webp' },
+            { name: 'Обои Палитра «Салгаду» PP72711-24', img: 'assets/wallpapers/pp_72711-24.webp' },
+            { name: 'Обои Палитра «Салгаду» PP72711-77', img: 'assets/wallpapers/pp_72711-77.webp' },
+            { name: 'Обои Палитра «Салгаду» PP72711-82', img: 'assets/wallpapers/pp_72711-82.webp' },
         ],
         floors: [
             { 
@@ -59,6 +65,19 @@ const database = {
     eco: {
         walls: [
             { name: 'Обои Палитра Рогожка VV72301-41', img: 'assets/wallpapers/image21.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72703-14', img: 'assets/wallpapers/tc_72703-14.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72703-71', img: 'assets/wallpapers/tc_72703-71.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72704-24', img: 'assets/wallpapers/tc_72704-24.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72704-28', img: 'assets/wallpapers/tc_72704-28.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72704-31', img: 'assets/wallpapers/tc_72704-31.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72704-44', img: 'assets/wallpapers/tc_72704-44.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72704-58', img: 'assets/wallpapers/tc_72704-58.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72705-14', img: 'assets/wallpapers/tc_72705-14.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72705-28', img: 'assets/wallpapers/tc_72705-28.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72705-88', img: 'assets/wallpapers/tc_72705-88.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72706-71', img: 'assets/wallpapers/tc_72706-71.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72706-73', img: 'assets/wallpapers/tc_72706-73.webp' },
+            { name: 'Обои Палитра «Энергия леса» TC72706-83', img: 'assets/wallpapers/tc_72706-83.webp' },
             { name: 'Обои Marburg Nuvia 36706', img: 'assets/wallpapers/image9.webp' },
             { name: 'Обои Sylva 59601 (Ёлочка)', img: 'assets/wallpapers/image15.webp' }
         ],
