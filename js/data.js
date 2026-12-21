@@ -41,7 +41,7 @@ const database = {
         walls: [
             { name: 'Обои Sylva 36899-001 (Синие)', img: 'assets/wallpapers/image18.webp' },
             { name: 'Обои Sylva 36806', img: 'assets/wallpapers/image13.webp' },
-            { name: 'Обои Sylva (Темные листья)', img: 'assets/wallpapers/image16.webp' }
+            { name: 'Обои Sylva 59605 (Елочка)', img: 'assets/wallpapers/image16.webp' }
         ],
         floors: [
             { 

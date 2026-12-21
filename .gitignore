@@ -4,3 +4,4 @@ source-pngs/
 # npm (на всякий случай)
 node_modules/
 *.png
+energy-forest-palette/
