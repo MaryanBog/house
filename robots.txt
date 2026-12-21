@@ -3,4 +3,4 @@ Allow: /
 Disallow: /assets/
 Disallow: /js/
 
-Sitemap: https://xn--80ao9ag.xn--90ais/sitemap.xml
+Sitemap: https://хауз.бел/sitemap.xml
